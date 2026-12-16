@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "MarkItDown 文档转换",
+    "description": "使用 Microsoft MarkItDown 在本机将 PDF、Word、PowerPoint、Excel、Outlook、HTML、EPUB 等文件转换为 Markdown。提供 markitdown_convert 工具；首次转换会自动从 PyPI 安装私有 Python 运行环境，文档内容不会离开本机。"
+  }
+}

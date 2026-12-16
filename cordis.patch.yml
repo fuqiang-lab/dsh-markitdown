@@ -1,0 +1,28 @@
+# @fqiang/dsh-markitdown bundle layer: inserts the Host plugin that registers
+# the markitdown_convert tool. Values shown are the defaults; edit them in
+# your profile's cordis.patch.yml to override this row.
+- insert:
+    - id: markitdown
+      name: '@fqiang/dsh-markitdown'
+      config:
+        # Set false to unload the tool without removing the package.
+        enabled: true
+        # null = use DSH's private runtime (DSH_HOME/markitdown, installed on
+        # first conversion). Or point to a Python 3.10+ interpreter that already
+        # has markitdown installed; the plugin then never provisions its own.
+        pythonPath: null
+        # null = DSH_HOME/markitdown. The private virtual environment lives here.
+        runtimeDir: null
+        # First use installs the bundled MarkItDown wheel and common optional
+        # converter dependencies from PyPI into the private runtime. Set false
+        # to forbid network installation (pythonPath or an existing runtime is
+        # then still usable).
+        autoInstall: true
+        # null = try the environment's default index (PyPI), then retry once on
+        # the USTC mirror if that fails or is too slow. Set an explicit http(s)
+        # index URL to use only that index.
+        indexUrl: null
+        # Cooperative deadline per tool call, including first-run installation.
+        timeoutMs: 600000
+        # Inline result cap. Use the tool's output argument to save a full document.
+        maxOutputChars: 60000

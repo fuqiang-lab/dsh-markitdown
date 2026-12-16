@@ -1,0 +1,53 @@
+{
+  "name": "@fqiang/dsh-markitdown",
+  "version": "0.1.1",
+  "description": "Local MarkItDown document-to-Markdown conversion for DeepSeek Harness.",
+  "license": "MIT",
+  "author": "fuqiang-lab",
+  "homepage": "https://github.com/fuqiang-lab/dsh-markitdown#readme",
+  "bugs": {
+    "url": "https://github.com/fuqiang-lab/dsh-markitdown/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fuqiang-lab/dsh-markitdown.git"
+  },
+  "type": "module",
+  "engines": {
+    "dsh": "^0.3.0-rc.2",
+    "node": "^22.19.0 || >=24.0.0"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "markitdown",
+    "markdown",
+    "document-conversion"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "src/config.js",
+    "src/process.js",
+    "src/python-env.js",
+    "python/runner.py",
+    "vendor/markitdown-0.1.10-py3-none-any.whl",
+    "vendor/MARKITDOWN-LICENSE.txt",
+    "cordis.patch.yml",
+    "locale/en.json",
+    "locale/zh.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

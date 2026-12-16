@@ -1,0 +1,8 @@
+node_modules/
+*.tgz
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db

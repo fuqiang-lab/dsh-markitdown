@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "MarkItDown converter",
+    "description": "Converts local PDF, Word, PowerPoint, Excel, Outlook, HTML, EPUB and other files to Markdown with Microsoft MarkItDown. Adds the markitdown_convert tool. The first conversion provisions a private Python runtime from PyPI; document contents stay on this machine."
+  }
+}

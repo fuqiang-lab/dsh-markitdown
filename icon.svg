@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <defs>
+    <linearGradient id="markitdown-page-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2f7ff"/>
+      <stop offset="1" stop-color="#d8e7ff"/>
+    </linearGradient>
+  </defs>
+  <path d="M8.5 3.5h13.2l6.8 6.8v20.2a2 2 0 0 1-2 2h-18a2 2 0 0 1-2-2v-25a2 2 0 0 1 2-2z" fill="url(#markitdown-page-fill)" stroke="#2b63c4" stroke-width="1.7" stroke-linejoin="round"/>
+  <path d="M21.7 3.5v5.3a1.5 1.5 0 0 0 1.5 1.5h5.3" fill="#b8d2ff" stroke="#2b63c4" stroke-width="1.7" stroke-linejoin="round"/>
+  <g fill="none" stroke="#1e4fa3" stroke-width="1.8" stroke-linecap="round">
+    <path d="M17.1 16.6l-2.2 11"/>
+    <path d="M22.6 16.6l-2.2 11"/>
+    <path d="M12.2 20.1h12.2"/>
+    <path d="M11.1 24.2h12.2"/>
+  </g>
+</svg>
