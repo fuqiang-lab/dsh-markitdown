@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="440" viewBox="0 0 1200 440"
+     role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">@fqiang/dsh-markitdown — local document conversion for DeepSeek Harness</title>
+  <desc id="hero-desc">A blueprint-blue page icon and the title dsh-markitdown sit beside a DeepSeek Harness host tool call. The tool markitdown_convert converts a local test.epub file and returns real Markdown with a heading, a link, bold text, and a bullet. The bundled runtime is MarkItDown 0.1.10; local files stay on the machine.</desc>
+
+  <rect width="1200" height="440" fill="#F3F7FE"/>
+
+  <g id="identity">
+    <rect x="64" y="34" width="72" height="72" rx="16" fill="#FFFFFF" stroke="#CFE0FA" stroke-width="1.5"/>
+    <!-- Existing plugin icon, enlarged inside a quiet tile. -->
+    <g transform="translate(70 40) scale(1.6667)">
+      <defs>
+        <linearGradient id="hero-icon-page-fill" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#f2f7ff"/>
+          <stop offset="1" stop-color="#d8e7ff"/>
+        </linearGradient>
+      </defs>
+      <path d="M8.5 3.5h13.2l6.8 6.8v20.2a2 2 0 0 1-2 2h-18a2 2 0 0 1-2-2v-25a2 2 0 0 1 2-2z" fill="url(#hero-icon-page-fill)" stroke="#2b63c4" stroke-width="1.7" stroke-linejoin="round"/>
+      <path d="M21.7 3.5v5.3a1.5 1.5 0 0 0 1.5 1.5h5.3" fill="#b8d2ff" stroke="#2b63c4" stroke-width="1.7" stroke-linejoin="round"/>
+      <g fill="none" stroke="#1e4fa3" stroke-width="1.8" stroke-linecap="round">
+        <path d="M17.1 16.6l-2.2 11"/>
+        <path d="M22.6 16.6l-2.2 11"/>
+        <path d="M12.2 20.1h12.2"/>
+        <path d="M11.1 24.2h12.2"/>
+      </g>
+    </g>
+
+    <text x="152" y="62"
+          font-family="ui-monospace, 'SFMono-Regular', Consolas, Menlo, monospace"
+          font-size="19" font-weight="600" letter-spacing="2" fill="#2B63C4">DEEPSEEK HARNESS · HOST TOOL</text>
+    <text x="152" y="91"
+          font-family="ui-monospace, 'SFMono-Regular', Consolas, Menlo, monospace"
+          font-size="21" font-weight="600" fill="#10233F">@fqiang/dsh-markitdown</text>
+
+    <text x="64" y="182"
+          font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif"
+          font-size="80" font-weight="800" letter-spacing="-1.2" fill="#10233F">dsh-markitdown</text>
+    <text x="64" y="241"
+          font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif"
+          font-size="36" font-weight="600" fill="#10233F">Turn local documents into Markdown</text>
+    <text x="64" y="284"
+          font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif"
+          font-size="36" font-weight="600" fill="#10233F">inside DeepSeek Harness.</text>
+
+    <line x1="64" y1="316" x2="640" y2="316" stroke="#CEDDF3" stroke-width="1"/>
+    <circle cx="72" cy="349" r="5" fill="#2B63C4"/>
+    <text x="88" y="355"
+          font-family="ui-monospace, 'SFMono-Regular', Consolas, Menlo, monospace"
+          font-size="18" letter-spacing="0.3" fill="#5D6F8C">LOCAL FILES ONLY  ·  NO CLOUD API KEY  ·  MIT</text>
+    <text x="64" y="394"
+          font-family="ui-monospace, 'SFMono-Regular', Consolas, Menlo, monospace"
+          font-size="18" letter-spacing="0.3" fill="#5D6F8C">MARKITDOWN 0.1.10  ·  DSH ^0.3.0-rc.2</text>
+  </g>
+
+  <!-- Real Markdown excerpt produced by the bundled runner from the upstream test.epub fixture. -->
+  <g id="tool-card">
+    <rect x="720" y="32" width="416" height="368" rx="18" fill="#10233F"/>
+    <text x="748" y="64"
+          font-family="ui-monospace, 'SFMono-Regular', Consolas, Menlo, monospace"
+          font-size="19" font-weight="700" fill="#F3F7FE">markitdown_convert</text>
+    <text x="1108" y="64" text-anchor="end"
+          font-family="ui-monospace, 'SFMono-Regular', Consolas, Menlo, monospace"
+          font-size="18" fill="#A9C0E4">test.epub</text>
+    <line x1="748" y1="80" x2="1108" y2="80" stroke="#2E4568" stroke-width="1"/>
+
+    <g font-family="ui-monospace, 'SFMono-Regular', Consolas, Menlo, monospace"
+       font-size="20" fill="#F3F7FE">
+      <text x="748" y="110"><tspan fill="#9FC7FF">markitdown_convert</tspan>({</text>
+      <text x="748" y="137">  <tspan fill="#FFB65C">"path"</tspan>: "test.epub"</text>
+      <text x="748" y="164">})</text>
+    </g>
+
+    <line x1="748" y1="183" x2="1108" y2="183" stroke="#2E4568" stroke-width="1"/>
+
+    <g font-family="ui-monospace, 'SFMono-Regular', Consolas, Menlo, monospace"
+       font-size="20" fill="#F3F7FE">
+      <text x="748" y="212"><tspan fill="#FFB65C">##</tspan> Test EPUB Document</text>
+      <text x="748" y="238"><tspan fill="#FFB65C">1.</tspan> [Chapter 1](chap_1.xhtml)</text>
+      <text x="748" y="264"><tspan fill="#FFB65C">#</tspan> Chapter 1: Test Content</text>
+      <text x="748" y="294">This is a <tspan fill="#FFB65C">**</tspan>test<tspan fill="#FFB65C">**</tspan> paragraph</text>
+      <text x="748" y="318">with some formatting.</text>
+      <text x="748" y="344"><tspan fill="#FFB65C">*</tspan> A bullet point</text>
+    </g>
+
+    <text x="748" y="382"
+          font-family="ui-monospace, 'SFMono-Regular', Consolas, Menlo, monospace"
+          font-size="18" fill="#A9C0E4">485 chars  ·  MarkItDown 0.1.10</text>
+  </g>
+</svg>

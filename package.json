@@ -42,6 +42,7 @@
     "locale/en.json",
     "locale/zh.json",
     "icon.svg",
+    "assets/readme/hero.svg",
     "README.md",
     "LICENSE"
   ],
