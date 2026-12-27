@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.npmjs.com/package/@fqiang/dsh-markitdown"><img src="https://img.shields.io/npm/v/@fqiang/dsh-markitdown?style=flat-square&labelColor=10233F&color=2B63C4" alt="npm version"></a>
-  <img src="https://img.shields.io/badge/DSH-%5E0.3.0--rc.2-2B63C4?style=flat-square&labelColor=10233F" alt="DeepSeek Harness ^0.3.0-rc.2">
+  <img src="https://img.shields.io/badge/DSH-0.3.0--rc.2%20--%3E%200.4.x-2B63C4?style=flat-square&labelColor=10233F" alt="DeepSeek Harness 0.3.0-rc.2 through 0.4.x">
   <img src="https://img.shields.io/badge/MarkItDown-0.1.10-2B63C4?style=flat-square&labelColor=10233F" alt="Bundled MarkItDown 0.1.10">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/License-MIT-2B63C4?style=flat-square&labelColor=10233F" alt="MIT License"></a>
 </p>
@@ -33,12 +33,12 @@ The first conversion prepares a private Python runtime and may download packages
 
 ## Install
 
-Requires DeepSeek Harness `0.3.0-rc.2` or a compatible `0.3.x` release. The declared Harness range is `^0.3.0-rc.2` (verified on `0.3.0-rc.2`).
+Requires DeepSeek Harness `0.3.0-rc.2` through `0.4.x`. The declared Harness range is `>=0.3.0-rc.2 <0.5.0-0` (verified on `0.3.0-rc.2` and `0.4.0-rc.1`).
 
-1. Install the npm bundle with an agent that has the `plugin_manager` tool: install `@fqiang/dsh-markitdown@0.1.1`. Or use the DSH CLI:
+1. Install the npm bundle with an agent that has the `plugin_manager` tool: install `@fqiang/dsh-markitdown@0.1.2`. Or use the DSH CLI:
 
    ```bash
-   dsh plugin --profile <profile> add @fqiang/dsh-markitdown@0.1.1
+   dsh plugin --profile <profile> add @fqiang/dsh-markitdown@0.1.2
    ```
 
 2. Make sure the **MarkItDown converter** bundle is selected on the DSH **Plugins** page.
@@ -151,7 +151,7 @@ You do not need to install MarkItDown yourself. On the first conversion, the plu
 
 ## Development
 
-The package has no Node dependencies and no install scripts. Its runtime is plain ESM plus a Python runner, a bundled wheel, locale JSON, and the icon. Published metadata declares `engines.dsh = "^0.3.0-rc.2"` and `engines.node = "^22.19.0 || >=24.0.0"`.
+The package has no Node dependencies and no install scripts. Its runtime is plain ESM plus a Python runner, a bundled wheel, locale JSON, and the icon. Published metadata declares `engines.dsh = ">=0.3.0-rc.2 <0.5.0-0"` and `engines.node = "^22.19.0 || >=24.0.0"`.
 
 ```powershell
 # Check the JavaScript sources.

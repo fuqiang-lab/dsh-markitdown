@@ -1,6 +1,6 @@
 {
   "name": "@fqiang/dsh-markitdown",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Local MarkItDown document-to-Markdown conversion for DeepSeek Harness.",
   "license": "MIT",
   "author": "fuqiang-lab",
@@ -14,7 +14,7 @@
   },
   "type": "module",
   "engines": {
-    "dsh": "^0.3.0-rc.2",
+    "dsh": ">=0.3.0-rc.2 <0.5.0-0",
     "node": "^22.19.0 || >=24.0.0"
   },
   "keywords": [
